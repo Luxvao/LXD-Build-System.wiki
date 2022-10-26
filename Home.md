@@ -11,6 +11,6 @@ lxdfile:
 `RUN` - Used to run commands in the container
 `COPY` - Used to copy files from disk to container (usage: `COPY <file_location> <destination>`)
 `CONFIGURE` - Coming soon
-`END` - You have to end every lxdfile with END
+`END` - You have to end every lxdfile with `END`
 `VOLUME` - Coming soon
 `DEVICE` - Coming soon
